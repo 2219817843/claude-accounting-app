@@ -38,6 +38,12 @@ npm run preview
 
 > 环境要求：Node.js 18+（Vite 6 支持范围 18 / 20 / 22+）。本项目开发环境为 Node 20.18。
 
+## 部署
+
+本应用是纯前端静态站点：`npm run build` 生成的 `dist/` 目录可直接部署到任意静态服务器，无需后端与环境变量。
+
+完整的部署说明见 [DEPLOY.md](./DEPLOY.md)，包含 GitHub Pages、Vercel、Netlify、Nginx 自建、Docker 五种方式，以及发版回滚流程和 LocalStorage 的数据可见性注意事项。
+
 ## 目录结构
 
 ```
@@ -45,6 +51,8 @@ ledger-app/
 ├── index.html                      HTML 入口
 ├── package.json                    依赖与脚本
 ├── vite.config.js                  Vite + React + Tailwind 插件配置
+├── README.md                       项目说明
+├── DEPLOY.md                       部署文档
 └── src/
     ├── main.jsx                    React 挂载入口
     ├── index.css                   Tailwind 引入与全局基础样式
